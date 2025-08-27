@@ -1,0 +1,20 @@
+body{
+    height: 100vh;
+}
+#container{
+    display: flex;
+    justify-content: center;
+ display: grid ; 
+    grid-template-columns: 100px 100px 100px 100px;
+    gap: 10px;
+    background-color: rgb(185, 190, 190);
+}
+#container a:hover{
+color: black;
+transform: translateY(-10px);
+
+}
+#container a:active{
+    background-color: rgb(95, 94, 92);
+    font-size: large;
+}
